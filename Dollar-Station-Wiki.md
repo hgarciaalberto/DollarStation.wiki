@@ -6,3 +6,4 @@ This is the project documentation where all the technical decisions will be expl
  - Androidx
  - Compose
  - Hilt
+ - Retrofit
